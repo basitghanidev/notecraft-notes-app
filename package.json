@@ -1,0 +1,35 @@
+{
+  "name": "notes-app-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack Notes App with Node.js, Express, MySQL, React, Pino Logger, Mocha/Chai, Jest, Socket.IO, and SonarQube",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "start:backend": "npm start --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "test:backend": "npm test --prefix backend",
+    "test:frontend": "npm test --prefix frontend",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:coverage": "npm run test:coverage --prefix backend && npm run test:coverage --prefix frontend",
+    "lint:backend": "npm run lint --prefix backend",
+    "lint:frontend": "npm run lint --prefix frontend",
+    "lint": "npm run lint:backend && npm run lint:frontend",
+    "db:init": "npm run db:init --prefix backend"
+  },
+  "keywords": [
+    "notes-app",
+    "nodejs",
+    "express",
+    "mysql",
+    "reactjs",
+    "pino",
+    "mocha",
+    "chai",
+    "jest",
+    "sonarqube",
+    "socketio"
+  ],
+  "license": "MIT"
+}
